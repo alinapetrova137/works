@@ -6,13 +6,13 @@
 
 <table border="1" cellpadding="6" cellspacing="0">
   <tr><th>№</th><th>Работа</th><th>Ссылка</th></tr>
-  <tr><td>1</td><td>Практическая работа №1</td><td><a href="УП/pr1.pdf">открыть</a></td></tr>
-  <tr><td>2</td><td>Практическая работа №2</td><td><a href="УП/pr2.pdf">открыть</a></td></tr>
+  <tr><td>1</td><td>Практическая работа №1</td><td><a href="УП/pr1 (1).docx">открыть</a></td></tr>
+  <tr><td>2</td><td>Практическая работа №2</td><td><a href="УП/pr2-kontekstnaya-reklama.docx">открыть</a></td></tr>
   <tr><td>3</td><td>Практическая работа №3</td><td><a href="УП/pr3.pdf">открыть</a></td></tr>
-  <tr><td>3</td><td>Практическая работа №4</td><td><a href="УП/pr4.pdf">открыть</a></td></tr>
-  <tr><td>3</td><td>Практическая работа №5</td><td><a href="УП/pr5.pdf">открыть</a></td></tr>
-  <tr><td>3</td><td>Практическая работа №6</td><td><a href="УП/pr6.pdf">открыть</a></td></tr>
-  <tr><td>3</td><td>Итоговый отчёт</td><td><a href="УП/itogovyy-otchet-up-09-02.pdf">открыть</a></td></tr>
+  <tr><td>3</td><td>Практическая работа №4</td><td><a href="УП/pr4-smm (1).pdf">открыть</a></td></tr>
+  <tr><td>3</td><td>Практическая работа №5</td><td><a href="УП/pr5 (1).pdf">открыть</a></td></tr>
+  <tr><td>3</td><td>Практическая работа №6</td><td><a href="УП/pr6 (2).pdf">открыть</a></td></tr>
+  <tr><td>3</td><td>Итоговый отчёт</td><td><a href="УП/Итоговый_отчёт_УП.09.02_Петрова_А.Г..pdf">открыть</a></td></tr>
 </table>
 
 ## Практические работы
