@@ -28,13 +28,16 @@
   <tr><td>1</td><td>Практическая работа №9</td><td><a href="pr/Pr9 (1).pdf">открыть</a></td></tr
   <tr><td>1</td><td>Практическая работа №10</td><td><a href="pr/Pr10 (1).pdf">открыть</a></td></tr    
   <tr><td>1</td><td>Практическая работа №11</td><td><a href="pr/Pr11.pdf">открыть</a></td></tr
+  <tr><td>1</td><td>Практическая работа №12</td><td><a href="pr/Pr12.pdf">открыть</a></td></tr
+  <tr><td>1</td><td>Практическая работа №13</td><td><a href="pr/Pr13.pdf">открыть</a></td></tr                                  <tr><td>1</td><td>Практическая работа №14</td><td><a href="pr/Pr14.pdf">открыть</a></td></tr                             
   <tr><td>1</td><td>Практическая работа №15</td><td><a href="pr/Pr15.pdf">открыть</a></td></tr          
   <tr><td>1</td><td>Практическая работа №16</td><td><a href="pr/Pr16.pdf">открыть</a></td></tr                                                                                           
 </table>
-## Лабортаорные работы
+## Лабораторные работы
 <table border="1" cellpadding="6" cellspacing="0">
   <tr><td>1</td><td>Лаба №1</td><td><a href="labs/labb1.pdf">открыть</a></td></tr>
   <tr><td>2</td><td>Лаба №2</td><td><a href="labs/labs2.pdf">открыть</a></td></tr>
+  <tr><td>2</td><td>Лаба №3</td><td><a href="labs/labs3.pdf">открыть</a></td></tr>
   <tr><td>2</td><td>Лаба №5</td><td><a href="labs/labs5.pdf">открыть</a></td></tr>
   <tr><td>2</td><td>Лаба №6</td><td><a href="labs/labs6.pdf">открыть</a></td></tr>
   <tr><td>2</td><td>Лаба №7</td><td><a href="labs/labs7.pdf">открыть</a></td></tr>
